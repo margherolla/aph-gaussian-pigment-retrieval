@@ -79,12 +79,12 @@ writetable(pigClusterTbl, fullfile(out_dir, 'pigment_clusters.csv'));
 % 3) Dendrogram
 %% ------------------------------------------------------------------------
 cluster_colors_pig = [
-    0.00 0.75 0.75;
     1.00 0.50 0.00;
+    0.00 0.75 0.75;
     0.50 0.50 0.50;
     0.45 0.45 1.00;
     0.60 0.30 0.80
-];
+    ];
 
 label_colors = zeros(numel(pigNames), 3);
 
