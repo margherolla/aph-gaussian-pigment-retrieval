@@ -180,7 +180,7 @@ for i = 1:size(apunc, 1)
 end
 
 % Compute the mean uncertainty spectrum across all stations (ignoring NaNs)
-mean_apunc = nanmean(apunc_int, 1);  % [1 × 321]
+mean_apunc = mean(apunc_int, 1, "omitnan");  % [1 × 321]
 
 % Now apunc_int contains the interpolated uncertainties for all stations
 amps = NaN(size(aph,1), size(coef2,2));
