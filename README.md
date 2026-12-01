@@ -103,7 +103,7 @@ The script uses paths relative to its own location. To use your own input workbo
 
 - MATLAB with support for `readtable`, `tiledlayout` and `exportgraphics` (R2020a or later is a reasonable starting point; minimum version has not been tested).
 - Optimization Toolbox for `lsqnonneg` in the Gaussian decomposition.
-- Statistics and Machine Learning Toolbox for hierarchical clustering and `nanmean` in the original Gaussian decomposition function.
+- Statistics and Machine Learning Toolbox for hierarchical clustering 
 
 ## Outputs
 
@@ -137,4 +137,4 @@ and
 
 **Costanzo, M., Brando, V. E., Boss, E., Chase, A. P., Doxaran, D. & Organelli, E.**, under review. *Estimation of phytoplankton community composition from continuous spectrophotometric measurements in coastal waters.*
 
-For Gaussian decomposition, see also Chase et al. (2014), *Decomposition of in situ particulate absorption spectra*, Methods in Oceanography, https://doi.org/10.1016/j.mio.2014.02.022.
+For Gaussian decomposition, see also Chase et al. (2013), *Decomposition of in situ particulate absorption spectra*, Methods in Oceanography, https://doi.org/10.1016/j.mio.2014.02.022.
